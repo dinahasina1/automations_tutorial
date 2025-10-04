@@ -1,0 +1,37 @@
+# Configurations d'environnement
+.env
+.env.local
+.env.production
+.env.development
+
+# Données Docker
+volumes/
+data/
+
+# Logs
+logs/
+*.log
+
+# Sauvegardes de base de données
+*.sql
+backup/
+
+# Cache et temporaire
+tmp/
+.cache/
+
+# OS générés
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AWS
+.aws/
+
+# Documentation temporaire
+temp/

@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "n8n PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "postgres",
+      "Username": "n8n_user",
+      "SSLMode": "prefer",
+      "Comment": "Base de données PostgreSQL pour n8n"
+    }
+  }
+}
